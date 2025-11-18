@@ -3,7 +3,7 @@ Pod::Spec.new do |spec|
   spec.version      = "1.0.0"
   spec.summary      = "Static variant of MyLibrary"
   spec.description  = "Contains static XCFrameworks for integration with other static SDKs."
-  spec.homepage     = "https://github.com/yourorg/MyLibrary"
+  spec.homepage     = "https://github.com/Madhan-ToneTag/ttiaputils.git"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
   spec.author       = { "Tonetag" => "dev@tonetag.com" }
   spec.platform     = :ios, "14.0"
