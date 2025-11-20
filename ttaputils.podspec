@@ -15,7 +15,7 @@ Pod::Spec.new do |spec|
   spec.vendored_frameworks = [
     "Frameworks/FlutterPluginRegistrant.xcframework",
     "Frameworks/google_maps_flutter_ios.xcframework",
-    "Frameworks/InAppChargingSDKiOS.xcframework",
+    "Frameworks/InAppChargingSDKiOS_.xcframework",
   ]
   spec.xcconfig = {
     'LIBRARY_SEARCH_PATHS' => '$(inherited) $(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)/ $(SDKROOT)/usr/lib/swift',
